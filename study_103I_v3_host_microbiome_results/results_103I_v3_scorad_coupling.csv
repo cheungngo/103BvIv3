@@ -1,0 +1,11 @@
+analysis,module,n,spearman_rho,pval
+Baseline_W0_SCORAD,S_aureus_Permissiveness_Score,51,0.2024,0.15432
+Baseline_W0_SCORAD,AMP_Normalization_Index,51,-0.171,0.23009
+Baseline_W0_SCORAD,KLK_to_LEKTI_Imbalance,51,0.0716,0.61742
+Baseline_W0_SCORAD,Protease_Inhibitor_LEKTI,51,-0.046,0.7487
+Baseline_W0_SCORAD,PDE4C_Epidermal,51,0.1884,0.18545
+Delta_W16_minus_W0_SCORAD,S_aureus_Permissiveness_Score,28,0.2961,0.12602
+Delta_W16_minus_W0_SCORAD,AMP_Normalization_Index,28,-0.4165,0.02746
+Delta_W16_minus_W0_SCORAD,KLK_to_LEKTI_Imbalance,28,0.1106,0.57541
+Delta_W16_minus_W0_SCORAD,Protease_Inhibitor_LEKTI,28,-0.0531,0.78845
+Delta_W16_minus_W0_SCORAD,PDE4C_Epidermal,28,-0.1998,0.30808
